@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_icon_mist_blue_background">#CFE8FF</color>
+    <color name="app_icon_peach_milk_background">#FFD8CF</color>
+    <color name="app_icon_grapefruit_background">#FFC8AA</color>
+    <color name="app_icon_apricot_background">#FFD38F</color>
+    <color name="app_icon_sage_background">#D1F0DF</color>
+</resources>
